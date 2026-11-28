@@ -1,0 +1,6 @@
+{
+  "name": "GraphED",
+  "description": "AI study assistant that maps lectures and PDFs into a knowledge graph so answers stay in context, connect ideas across topics, and show their work.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
